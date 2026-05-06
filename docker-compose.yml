@@ -1,0 +1,6 @@
+version: "3.9"
+
+services: {}
+
+# TODO:
+# להוסיף בהמשך שירותים כמו PostgreSQL ו-Redis לפי צרכי הפרויקט.
